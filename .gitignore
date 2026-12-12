@@ -1,0 +1,50 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Root-anchored runtime data & large outputs (do NOT ignore src/data/)
+/data/
+/outputs/*
+!/outputs/toy2d/
+/outputs/toy2d/*
+!/outputs/toy2d/metrics.json
+!/outputs/cifar10/
+/outputs/cifar10/*
+!/outputs/cifar10/fm_ot/
+/outputs/cifar10/fm_ot/*
+!/outputs/cifar10/fm_ot/train_config.json
+!/outputs/cifar10/fm_ot/eval_dopri5/
+/outputs/cifar10/fm_ot/eval_dopri5/*
+!/outputs/cifar10/fm_ot/eval_dopri5/dopri5_eval_fm_ot.json
+!/outputs/cifar10/fm_dif/
+/outputs/cifar10/fm_dif/*
+!/outputs/cifar10/fm_dif/train_config.json
+!/outputs/cifar10/fm_dif/eval_dopri5/
+/outputs/cifar10/fm_dif/eval_dopri5/*
+!/outputs/cifar10/fm_dif/eval_dopri5/dopri5_eval_fm_dif.json
+!/outputs/cifar10/solver_benchmark/
+/outputs/cifar10/solver_benchmark/*
+!/outputs/cifar10/solver_benchmark/solver_benchmark.json
+
+# Model checkpoints & archives (distributed via GitHub Releases)
+*.pkl
+*.npz
+*.tar.gz
+
+# Local-only files
+/report/
+/poster/
+/scripts/jt_python.sh
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.xdv

@@ -1,0 +1,19 @@
+{
+  "path_type": "fm_ot",
+  "train_step": 20000,
+  "ckpt": "outputs/cifar10/fm_ot/checkpoints/ckpt_step_020000.pkl",
+  "use_ema": true,
+  "solver": "dopri5",
+  "atol": 1e-05,
+  "rtol": 1e-05,
+  "num_samples": 50000,
+  "batch_size": 128,
+  "avg_nfe": 162.10496,
+  "avg_accepted_steps": 22.8864,
+  "avg_rejected_steps": 3.79776,
+  "total_sampling_sec": 9260.231486669005,
+  "ms_per_image": 185.2046297333801,
+  "fid": 27.488216330866635,
+  "fid_backend": "pytorch_fid",
+  "sample_grid": "./outputs/cifar10/fm_ot/eval_dopri5/samples_fm_ot_dopri5.png"
+}

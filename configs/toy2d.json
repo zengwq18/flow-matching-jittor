@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "bound": 4.0,
+  "hidden_dim": 512,
+  "num_layers": 5,
+  "time_emb_dim": 32,
+  "train_steps": 10000,
+  "batch_size": 1024,
+  "lr": 1e-3,
+  "grad_clip": 1.0,
+  "log_every": 1000,
+  "n_eval_samples": 20000,
+  "n_traj_points": 150,
+  "time_slices": [0.0, 0.2, 0.4, 0.6, 0.8, 1.0],
+  "low_nfe_budgets": [4, 8, 10, 20],
+  "sigma_min": 1e-4,
+  "beta_min": 0.1,
+  "beta_max": 20.0,
+  "vp_eps": 1e-5
+}
